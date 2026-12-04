@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "id": 171,
+      "links": {
+        "store": "https://cometcollective.ampsuite.com/store/view_release?release=171",
+        "youtube": "https://www.youtube.com/watch?v=GveYZZG3jZM",
+        "spotify": "https://open.spotify.com/album/0CP5VSqr4b3fpY77q3P0sU",
+        "apple": "https://music.apple.com/us/album/sonar-single/6838855993"
+      },
+      "checks": 1,
+      "title": "Sonar",
+      "artists": [
+        "Broosh",
+        "Elastic"
+      ],
+      "label": "Comet Collective",
+      "genre": "Psy Trance",
+      "blurb": "Deep beneath the surface, there's a world where sound travels further than words.\r\n\r\nInspired by the mysteries of the deep, Broosh & Elastic dive into a world of distant echoes, hidden connections, and frequencies that seem to speak their own language.\r\n\r\nSomewhere between silence and sound, Sonar comes to life.\r\n\r\nA reminder that even across the greatest distances, there's always a way to connect.",
+      "artSource": "https://cometcollective.ampsuite.com/uploaded/500x500/img_989820926_11620.jpg",
+      "slug": "sonar",
+      "addedAt": "2026-12-04",
+      "art": "art/sonar.jpg",
+      "releaseDate": "2026-12-04",
+      "tracks": [
+        "Sonar"
+      ],
+      "upc": "5063857881999",
+      "lastChecked": "2026-12-04"
+    },
+    {
       "id": 170,
       "links": {
         "store": "https://cometcollective.ampsuite.com/store/view_release?release=170",
@@ -4312,5 +4340,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-11-27T10:52:56.505Z"
+  "updated": "2026-12-04T09:51:35.927Z"
 }
