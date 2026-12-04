@@ -8,7 +8,7 @@
         "spotify": "https://open.spotify.com/album/0CP5VSqr4b3fpY77q3P0sU",
         "apple": "https://music.apple.com/us/album/sonar-single/6838855993"
       },
-      "checks": 1,
+      "checks": 2,
       "title": "Sonar",
       "artists": [
         "Broosh",
@@ -4340,5 +4340,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-04T09:51:35.927Z"
+  "updated": "2026-12-04T10:06:15.863Z"
 }

@@ -1,7 +1,6 @@
-Sync 2026-12-04T09:51:35.928Z
+Sync 2026-12-04T10:06:15.865Z
 Checking the Comet store…
   155 releases in the store
-  + New: Sonar by Broosh, Elastic
 Spotify: 4 recent albums from the label
 Looking up platform links for 1 releases…
   ! beatport catalog unavailable: HTTP 403 for https://www.beatport.com/label/comet-musicians/101053/releases?page=1&per_page=50
@@ -15,5 +14,5 @@ Looking up platform links for 1 releases…
     · Ornament - The Return
     · Ornament - Mind Manifest
 Bandcamp order: 143 releases placed
-  Sonar: found youtube, spotify, apple · still missing beatport, bandcamp, soundcloud
+  Sonar: nothing new · still missing bandcamp
 Saved changes.
