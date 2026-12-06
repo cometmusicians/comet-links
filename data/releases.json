@@ -6,9 +6,10 @@
         "store": "https://cometcollective.ampsuite.com/store/view_release?release=171",
         "youtube": "https://www.youtube.com/watch?v=GveYZZG3jZM",
         "spotify": "https://open.spotify.com/album/0CP5VSqr4b3fpY77q3P0sU",
-        "apple": "https://music.apple.com/us/album/sonar-single/6838855993"
+        "apple": "https://music.apple.com/us/album/sonar-single/6838855993",
+        "bandcamp": "https://comet-collective.bandcamp.com/album/sonar"
       },
-      "checks": 5,
+      "checks": 6,
       "title": "Sonar",
       "artists": [
         "Broosh",
@@ -26,7 +27,7 @@
         "Sonar"
       ],
       "upc": "5063857881999",
-      "lastChecked": "2026-12-05"
+      "lastChecked": "2026-12-06"
     },
     {
       "id": 170,
@@ -57,7 +58,7 @@
         "Meaning of Music"
       ],
       "upc": "5063857874533",
-      "bcOrder": 0
+      "bcOrder": 1
     },
     {
       "id": 169,
@@ -88,7 +89,7 @@
         "Tabla Hafla"
       ],
       "upc": "5063857871976",
-      "bcOrder": 1
+      "bcOrder": 2
     },
     {
       "id": 168,
@@ -120,7 +121,7 @@
         "Beautiful Error"
       ],
       "upc": "5063857861540",
-      "bcOrder": 2
+      "bcOrder": 3
     },
     {
       "id": 164,
@@ -151,7 +152,7 @@
         "Fluiting Energy",
         "Sparkgling Positive"
       ],
-      "bcOrder": 3
+      "bcOrder": 4
     },
     {
       "id": 166,
@@ -178,7 +179,7 @@
       "lastChecked": "2026-11-20",
       "releaseDate": "2026-10-30",
       "upc": "5063857799188",
-      "bcOrder": 4
+      "bcOrder": 5
     },
     {
       "id": 167,
@@ -206,7 +207,7 @@
       "checks": 1,
       "lastChecked": "2026-10-30",
       "releaseDate": "2026-10-23",
-      "bcOrder": 5
+      "bcOrder": 6
     },
     {
       "id": 165,
@@ -237,7 +238,7 @@
         "Fire Breathing"
       ],
       "upc": "5063857789790",
-      "bcOrder": 6
+      "bcOrder": 7
     },
     {
       "id": 163,
@@ -263,7 +264,7 @@
       "art": "art/night-destination.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 7
+      "bcOrder": 8
     },
     {
       "id": 162,
@@ -288,7 +289,7 @@
       "art": "art/test-your-mind.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 8
+      "bcOrder": 9
     },
     {
       "id": 161,
@@ -315,7 +316,7 @@
       "art": "art/imagine-leex-widox-remix.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 9
+      "bcOrder": 10
     },
     {
       "id": 160,
@@ -346,7 +347,7 @@
         "Prometheus"
       ],
       "upc": "5063857086332",
-      "bcOrder": 10
+      "bcOrder": 11
     },
     {
       "id": 159,
@@ -373,7 +374,7 @@
       "art": "art/mantis.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 11
+      "bcOrder": 12
     },
     {
       "id": 158,
@@ -400,7 +401,7 @@
       "art": "art/blue-lion.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 12
+      "bcOrder": 13
     },
     {
       "id": 153,
@@ -425,7 +426,7 @@
       "art": "art/align.jpg",
       "checks": 25,
       "lastChecked": "2026-11-06",
-      "bcOrder": 14
+      "bcOrder": 15
     },
     {
       "id": 152,
@@ -450,7 +451,7 @@
       "art": "art/do-not-disturb.jpg",
       "checks": 25,
       "lastChecked": "2026-11-06",
-      "bcOrder": 15
+      "bcOrder": 16
     },
     {
       "id": 151,
@@ -480,7 +481,7 @@
         "Psyclone"
       ],
       "upc": "5063857735445",
-      "bcOrder": 16
+      "bcOrder": 17
     },
     {
       "id": 150,
@@ -509,7 +510,7 @@
       "tracks": [
         "Isabella"
       ],
-      "bcOrder": 17
+      "bcOrder": 18
     },
     {
       "id": 149,
@@ -538,7 +539,7 @@
         "Trick"
       ],
       "upc": "5063857735421",
-      "bcOrder": 18
+      "bcOrder": 19
     },
     {
       "id": 148,
@@ -563,7 +564,7 @@
       "art": "art/the-middle-way.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 19
+      "bcOrder": 20
     },
     {
       "id": 147,
@@ -588,7 +589,7 @@
       "art": "art/control-the-machine.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 20
+      "bcOrder": 21
     },
     {
       "id": 146,
@@ -613,7 +614,7 @@
       "art": "art/helix.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 21
+      "bcOrder": 22
     },
     {
       "id": 145,
@@ -638,7 +639,7 @@
       "art": "art/the-future.jpg",
       "checks": 25,
       "lastChecked": "2026-11-06",
-      "bcOrder": 22
+      "bcOrder": 23
     },
     {
       "id": 144,
@@ -663,7 +664,7 @@
       "art": "art/discovery-channel.jpg",
       "checks": 25,
       "lastChecked": "2026-11-06",
-      "bcOrder": 23
+      "bcOrder": 24
     },
     {
       "id": 143,
@@ -688,7 +689,7 @@
       "art": "art/noize.jpg",
       "checks": 1,
       "lastChecked": "2026-10-30",
-      "bcOrder": 24
+      "bcOrder": 25
     },
     {
       "id": 155,
@@ -719,7 +720,7 @@
         "Forte"
       ],
       "upc": "5063857730174",
-      "bcOrder": 25
+      "bcOrder": 26
     },
     {
       "id": 156,
@@ -744,7 +745,7 @@
       "art": "art/flick.jpg",
       "checks": 25,
       "lastChecked": "2026-11-06",
-      "bcOrder": 26
+      "bcOrder": 27
     },
     {
       "id": 157,
@@ -771,7 +772,7 @@
       "art": "art/spectrum-of-existence.jpg",
       "checks": 25,
       "lastChecked": "2026-11-06",
-      "bcOrder": 27
+      "bcOrder": 28
     },
     {
       "id": 141,
@@ -801,7 +802,7 @@
         "Majo"
       ],
       "upc": "5063857721363",
-      "bcOrder": 28
+      "bcOrder": 29
     },
     {
       "id": 140,
@@ -832,7 +833,7 @@
         "Spaghetti Mind"
       ],
       "upc": "5063857718998",
-      "bcOrder": 29
+      "bcOrder": 30
     },
     {
       "id": 138,
@@ -863,7 +864,7 @@
         "Storm"
       ],
       "upc": "5063857614887",
-      "bcOrder": 30
+      "bcOrder": 31
     },
     {
       "id": 139,
@@ -892,7 +893,7 @@
         "Imperfections"
       ],
       "upc": "5063857614559",
-      "bcOrder": 31
+      "bcOrder": 32
     },
     {
       "id": 136,
@@ -920,7 +921,7 @@
         "Rocky Tears - Robots - Detune Remix"
       ],
       "upc": "5063857612852",
-      "bcOrder": 33
+      "bcOrder": 34
     },
     {
       "id": 134,
@@ -949,7 +950,7 @@
         "One"
       ],
       "upc": "5063857611121",
-      "bcOrder": 34
+      "bcOrder": 35
     },
     {
       "id": 135,
@@ -979,7 +980,7 @@
         "Universe"
       ],
       "upc": "5063857610155",
-      "bcOrder": 35
+      "bcOrder": 36
     },
     {
       "id": 133,
@@ -1008,7 +1009,7 @@
         "Everything Will Bloom"
       ],
       "upc": "5063857608503",
-      "bcOrder": 36
+      "bcOrder": 37
     },
     {
       "id": 132,
@@ -1037,7 +1038,7 @@
         "Knocking on the Door"
       ],
       "upc": "5063857367189",
-      "bcOrder": 37
+      "bcOrder": 38
     },
     {
       "id": 131,
@@ -1066,7 +1067,7 @@
         "Alien John"
       ],
       "upc": "5063857362818",
-      "bcOrder": 38
+      "bcOrder": 39
     },
     {
       "id": 129,
@@ -1106,7 +1107,7 @@
         "Scala"
       ],
       "upc": "5063857351041",
-      "bcOrder": 39
+      "bcOrder": 40
     },
     {
       "id": 130,
@@ -1135,7 +1136,7 @@
         "The Falling Tree"
       ],
       "upc": "5063857205948",
-      "bcOrder": 40
+      "bcOrder": 41
     },
     {
       "id": 128,
@@ -1163,7 +1164,7 @@
         "Lucid Trip"
       ],
       "upc": "5063857201827",
-      "bcOrder": 41
+      "bcOrder": 42
     },
     {
       "id": 127,
@@ -1192,7 +1193,7 @@
         "Biryani"
       ],
       "upc": "5063857187404",
-      "bcOrder": 42
+      "bcOrder": 43
     },
     {
       "id": 126,
@@ -1221,7 +1222,7 @@
         "Mysterious Illusions"
       ],
       "upc": "5063857141338",
-      "bcOrder": 43
+      "bcOrder": 44
     },
     {
       "id": 125,
@@ -1250,7 +1251,7 @@
         "Cyber ​​Attack"
       ],
       "upc": "5063857141093",
-      "bcOrder": 44
+      "bcOrder": 45
     },
     {
       "id": 124,
@@ -1278,7 +1279,7 @@
         "Feedback"
       ],
       "upc": "5063857121255",
-      "bcOrder": 45
+      "bcOrder": 46
     },
     {
       "id": 123,
@@ -1308,7 +1309,7 @@
         "Night Growl"
       ],
       "upc": "5063857007771",
-      "bcOrder": 46
+      "bcOrder": 47
     },
     {
       "id": 121,
@@ -1331,7 +1332,7 @@
       "art": "art/its-not-tomorrow-yet.jpg",
       "checks": 54,
       "lastChecked": "2026-11-15",
-      "bcOrder": 48
+      "bcOrder": 49
     },
     {
       "id": 120,
@@ -1360,7 +1361,7 @@
         "Disorder"
       ],
       "upc": "5063544953114",
-      "bcOrder": 49
+      "bcOrder": 50
     },
     {
       "id": 119,
@@ -1389,7 +1390,7 @@
         "Beyond the Edge"
       ],
       "upc": "5063544868159",
-      "bcOrder": 50
+      "bcOrder": 51
     },
     {
       "id": 118,
@@ -1422,7 +1423,7 @@
         "Human Check"
       ],
       "upc": "5063544868142",
-      "bcOrder": 51
+      "bcOrder": 52
     },
     {
       "id": 115,
@@ -1450,7 +1451,7 @@
         "Physical Structure"
       ],
       "upc": "5063544842395",
-      "bcOrder": 52
+      "bcOrder": 53
     },
     {
       "id": 114,
@@ -1475,7 +1476,7 @@
       "art": "art/ominous-presence.jpg",
       "releaseDate": "2025-07-04",
       "lastChecked": "2026-11-06",
-      "bcOrder": 53
+      "bcOrder": 54
     },
     {
       "id": 113,
@@ -1501,7 +1502,7 @@
       "art": "art/overloop.jpg",
       "releaseDate": "2025-06-27",
       "lastChecked": "2026-11-06",
-      "bcOrder": 54
+      "bcOrder": 55
     },
     {
       "id": 112,
@@ -1527,7 +1528,7 @@
       "art": "art/the-groovy-the-nonsense.jpg",
       "releaseDate": "2025-06-13",
       "lastChecked": "2026-11-06",
-      "bcOrder": 55
+      "bcOrder": 56
     },
     {
       "id": 111,
@@ -1552,7 +1553,7 @@
       "art": "art/lost-in-the-rhythm.jpg",
       "releaseDate": "2025-06-06",
       "lastChecked": "2026-11-06",
-      "bcOrder": 56
+      "bcOrder": 57
     },
     {
       "id": 110,
@@ -1577,7 +1578,7 @@
       "art": "art/on-it.jpg",
       "releaseDate": "2025-05-23",
       "lastChecked": "2026-11-06",
-      "bcOrder": 57
+      "bcOrder": 58
     },
     {
       "id": 109,
@@ -1603,7 +1604,7 @@
       "art": "art/higher-mind.jpg",
       "releaseDate": "2025-05-16",
       "lastChecked": "2026-11-06",
-      "bcOrder": 58
+      "bcOrder": 59
     },
     {
       "id": 108,
@@ -1628,7 +1629,7 @@
       "art": "art/memories-of-earth.jpg",
       "releaseDate": "2025-05-09",
       "lastChecked": "2026-11-06",
-      "bcOrder": 59
+      "bcOrder": 60
     },
     {
       "id": 107,
@@ -1654,7 +1655,7 @@
       "art": "art/travelers.jpg",
       "releaseDate": "2025-05-02",
       "lastChecked": "2026-11-06",
-      "bcOrder": 60
+      "bcOrder": 61
     },
     {
       "id": 106,
@@ -1681,7 +1682,7 @@
       "art": "art/there-is-a-space.jpg",
       "releaseDate": "2025-04-25",
       "lastChecked": "2026-11-06",
-      "bcOrder": 61
+      "bcOrder": 62
     },
     {
       "id": 105,
@@ -1707,7 +1708,7 @@
       "art": "art/time-is-now.jpg",
       "releaseDate": "2025-04-18",
       "lastChecked": "2026-11-06",
-      "bcOrder": 62
+      "bcOrder": 63
     },
     {
       "id": 104,
@@ -1733,7 +1734,7 @@
       "art": "art/broken-reality.jpg",
       "releaseDate": "2025-04-11",
       "lastChecked": "2026-11-06",
-      "bcOrder": 63
+      "bcOrder": 64
     },
     {
       "id": 103,
@@ -1759,7 +1760,7 @@
       "art": "art/human-check.jpg",
       "releaseDate": "2025-04-04",
       "lastChecked": "2026-11-06",
-      "bcOrder": 64
+      "bcOrder": 65
     },
     {
       "id": 102,
@@ -1784,7 +1785,7 @@
       "art": "art/fear-of-the-arp.jpg",
       "releaseDate": "2025-03-28",
       "lastChecked": "2026-11-06",
-      "bcOrder": 65
+      "bcOrder": 66
     },
     {
       "id": 99,
@@ -1809,7 +1810,7 @@
       "art": "art/trip-the-light-fantastic.jpg",
       "releaseDate": "2025-03-21",
       "lastChecked": "2026-11-06",
-      "bcOrder": 66
+      "bcOrder": 67
     },
     {
       "id": 101,
@@ -1834,7 +1835,7 @@
       "art": "art/dot-flow.jpg",
       "releaseDate": "2025-03-14",
       "lastChecked": "2026-11-06",
-      "bcOrder": 67
+      "bcOrder": 68
     },
     {
       "id": 98,
@@ -1860,7 +1861,7 @@
       "art": "art/grounded.jpg",
       "releaseDate": "2025-02-28",
       "lastChecked": "2026-11-06",
-      "bcOrder": 68
+      "bcOrder": 69
     },
     {
       "id": 97,
@@ -1885,7 +1886,7 @@
       "art": "art/marshes.jpg",
       "releaseDate": "2025-02-21",
       "lastChecked": "2026-11-06",
-      "bcOrder": 69
+      "bcOrder": 70
     },
     {
       "id": 96,
@@ -1911,7 +1912,7 @@
       "art": "art/the-walsh.jpg",
       "releaseDate": "2025-02-14",
       "lastChecked": "2026-11-06",
-      "bcOrder": 70
+      "bcOrder": 71
     },
     {
       "id": 95,
@@ -1937,7 +1938,7 @@
       "art": "art/mamasota.jpg",
       "releaseDate": "2025-02-07",
       "lastChecked": "2026-11-06",
-      "bcOrder": 71
+      "bcOrder": 72
     },
     {
       "id": 93,
@@ -1962,7 +1963,7 @@
       "art": "art/momentum.jpg",
       "releaseDate": "2024-12-27",
       "lastChecked": "2026-11-06",
-      "bcOrder": 73
+      "bcOrder": 74
     },
     {
       "id": 91,
@@ -1987,7 +1988,7 @@
       "art": "art/midnight-sprout.jpg",
       "releaseDate": "2024-12-13",
       "lastChecked": "2026-11-06",
-      "bcOrder": 75
+      "bcOrder": 76
     },
     {
       "id": 90,
@@ -2012,7 +2013,7 @@
       "art": "art/scala.jpg",
       "releaseDate": "2024-12-06",
       "lastChecked": "2026-11-06",
-      "bcOrder": 76
+      "bcOrder": 77
     },
     {
       "id": 89,
@@ -2037,7 +2038,7 @@
       "art": "art/north.jpg",
       "releaseDate": "2024-11-01",
       "lastChecked": "2026-11-06",
-      "bcOrder": 77
+      "bcOrder": 78
     },
     {
       "id": 88,
@@ -2061,7 +2062,7 @@
       "backfill": true,
       "art": "art/jimmys-dream.jpg",
       "lastChecked": "2026-11-06",
-      "bcOrder": 78
+      "bcOrder": 79
     },
     {
       "id": 87,
@@ -2093,7 +2094,7 @@
         "Voices"
       ],
       "upc": "5063544166224",
-      "bcOrder": 79
+      "bcOrder": 80
     },
     {
       "id": 86,
@@ -2123,7 +2124,7 @@
         "Somnium"
       ],
       "upc": "5063544136821",
-      "bcOrder": 80
+      "bcOrder": 81
     },
     {
       "id": 85,
@@ -2153,7 +2154,7 @@
         "Heaven on Earth"
       ],
       "upc": "5063544136661",
-      "bcOrder": 81
+      "bcOrder": 82
     },
     {
       "id": 84,
@@ -2182,7 +2183,7 @@
         "Frozen Ends"
       ],
       "upc": "5063544104196",
-      "bcOrder": 82
+      "bcOrder": 83
     },
     {
       "id": 83,
@@ -2211,7 +2212,7 @@
         "Technieli"
       ],
       "upc": "5063544076431",
-      "bcOrder": 83
+      "bcOrder": 84
     },
     {
       "id": 82,
@@ -2243,7 +2244,7 @@
         "Twilighting"
       ],
       "upc": "5063544022056",
-      "bcOrder": 84
+      "bcOrder": 85
     },
     {
       "id": 81,
@@ -2272,7 +2273,7 @@
         "Apolline"
       ],
       "upc": "5063544006278",
-      "bcOrder": 85
+      "bcOrder": 86
     },
     {
       "id": 79,
@@ -2302,7 +2303,7 @@
         "Purple Passion"
       ],
       "upc": "5063181986032",
-      "bcOrder": 86
+      "bcOrder": 87
     },
     {
       "id": 77,
@@ -2334,7 +2335,7 @@
         "Exogorth"
       ],
       "upc": "5063181963538",
-      "bcOrder": 88
+      "bcOrder": 89
     },
     {
       "id": 74,
@@ -2365,7 +2366,7 @@
         "Solution"
       ],
       "upc": "5063181896072",
-      "bcOrder": 89
+      "bcOrder": 90
     },
     {
       "id": 75,
@@ -2395,7 +2396,7 @@
         "Modular Rhythm"
       ],
       "upc": "5063181859886",
-      "bcOrder": 90
+      "bcOrder": 91
     },
     {
       "id": 72,
@@ -2425,7 +2426,7 @@
         "Don't Stop the Rave"
       ],
       "upc": "5063181843090",
-      "bcOrder": 91
+      "bcOrder": 92
     },
     {
       "id": 73,
@@ -2457,7 +2458,7 @@
         "The Paradoxical State"
       ],
       "upc": "5063181859626",
-      "bcOrder": 92
+      "bcOrder": 93
     },
     {
       "id": 71,
@@ -2486,7 +2487,7 @@
         "Downtown Mushrooms"
       ],
       "upc": "5063181782078",
-      "bcOrder": 93
+      "bcOrder": 94
     },
     {
       "id": 70,
@@ -2515,7 +2516,7 @@
         "Here and There"
       ],
       "upc": "5063181782061",
-      "bcOrder": 94
+      "bcOrder": 95
     },
     {
       "id": 69,
@@ -2545,7 +2546,7 @@
         "Chanting Universe"
       ],
       "upc": "5063181771188",
-      "bcOrder": 95
+      "bcOrder": 96
     },
     {
       "id": 68,
@@ -2576,7 +2577,7 @@
         "Lying Sun"
       ],
       "upc": "5063181744205",
-      "bcOrder": 96
+      "bcOrder": 97
     },
     {
       "id": 67,
@@ -2605,7 +2606,7 @@
         "Unknown Voices"
       ],
       "upc": "5063181709907",
-      "bcOrder": 97
+      "bcOrder": 98
     },
     {
       "id": 60,
@@ -2634,7 +2635,7 @@
         "Pigments"
       ],
       "upc": "5063181563929",
-      "bcOrder": 98
+      "bcOrder": 99
     },
     {
       "id": 64,
@@ -2664,7 +2665,7 @@
         "1000 Lifetimes"
       ],
       "upc": "5063181546564",
-      "bcOrder": 99
+      "bcOrder": 100
     },
     {
       "id": 63,
@@ -2695,7 +2696,7 @@
         "Nights"
       ],
       "upc": "5063181546243",
-      "bcOrder": 100
+      "bcOrder": 101
     },
     {
       "id": 62,
@@ -2724,7 +2725,7 @@
         "Nightlight"
       ],
       "upc": "5063181527860",
-      "bcOrder": 101
+      "bcOrder": 102
     },
     {
       "id": 56,
@@ -2755,7 +2756,7 @@
         "Planet Tree"
       ],
       "upc": "5063181497149",
-      "bcOrder": 102
+      "bcOrder": 103
     },
     {
       "id": 61,
@@ -2785,7 +2786,7 @@
         "Flow"
       ],
       "upc": "5063181513153",
-      "bcOrder": 103
+      "bcOrder": 104
     },
     {
       "id": 57,
@@ -2817,7 +2818,7 @@
         "Astral Carnival"
       ],
       "upc": "5063181487348",
-      "bcOrder": 104
+      "bcOrder": 105
     },
     {
       "id": 59,
@@ -2846,7 +2847,7 @@
         "Ocean Strangers"
       ],
       "upc": "5063181487065",
-      "bcOrder": 105
+      "bcOrder": 106
     },
     {
       "id": 55,
@@ -2875,7 +2876,7 @@
         "Shift Ctrl"
       ],
       "upc": "5063181424213",
-      "bcOrder": 107
+      "bcOrder": 108
     },
     {
       "id": 54,
@@ -2905,7 +2906,7 @@
         "Under Your Nose"
       ],
       "upc": "5063181430665",
-      "bcOrder": 108
+      "bcOrder": 109
     },
     {
       "id": 53,
@@ -2935,7 +2936,7 @@
         "Audacity"
       ],
       "upc": "5063181407803",
-      "bcOrder": 109
+      "bcOrder": 110
     },
     {
       "id": 36,
@@ -2965,7 +2966,7 @@
         "Message From"
       ],
       "upc": "5063181400873",
-      "bcOrder": 110
+      "bcOrder": 111
     },
     {
       "id": 52,
@@ -2994,7 +2995,7 @@
         "Intelligent Being"
       ],
       "upc": "5063181390631",
-      "bcOrder": 111
+      "bcOrder": 112
     },
     {
       "id": 51,
@@ -3023,7 +3024,7 @@
         "Base on Mars"
       ],
       "upc": "5063181376987",
-      "bcOrder": 112
+      "bcOrder": 113
     },
     {
       "id": 50,
@@ -3052,7 +3053,7 @@
         "Organised Chaos"
       ],
       "upc": "5063181344481",
-      "bcOrder": 113
+      "bcOrder": 114
     },
     {
       "id": 49,
@@ -3080,7 +3081,7 @@
         "Octopus"
       ],
       "upc": "5063181315160",
-      "bcOrder": 114
+      "bcOrder": 115
     },
     {
       "id": 48,
@@ -3108,7 +3109,7 @@
         "D-Style"
       ],
       "upc": "5063181306199",
-      "bcOrder": 115
+      "bcOrder": 116
     },
     {
       "id": 43,
@@ -3137,7 +3138,7 @@
         "Mountains"
       ],
       "upc": "5063181291723",
-      "bcOrder": 116
+      "bcOrder": 117
     },
     {
       "id": 37,
@@ -3166,7 +3167,7 @@
         "Frequencies"
       ],
       "upc": "5063181274580",
-      "bcOrder": 117
+      "bcOrder": 118
     },
     {
       "id": 35,
@@ -3198,7 +3199,7 @@
         "Falling Stars"
       ],
       "upc": "5063181236908",
-      "bcOrder": 118
+      "bcOrder": 119
     },
     {
       "id": 38,
@@ -3228,7 +3229,7 @@
         "Vikings Revolution"
       ],
       "upc": "5063181225032",
-      "bcOrder": 119
+      "bcOrder": 120
     },
     {
       "id": 40,
@@ -3259,7 +3260,7 @@
         "Hope"
       ],
       "upc": "5063181201906",
-      "bcOrder": 120
+      "bcOrder": 121
     },
     {
       "id": 33,
@@ -3291,7 +3292,7 @@
         "Pasta Aggressive"
       ],
       "upc": "5063181184681",
-      "bcOrder": 121
+      "bcOrder": 122
     },
     {
       "id": 41,
@@ -3322,7 +3323,7 @@
         "Sutlach"
       ],
       "upc": "5063181176099",
-      "bcOrder": 122
+      "bcOrder": 123
     },
     {
       "id": 34,
@@ -3352,7 +3353,7 @@
         "East Myst"
       ],
       "upc": "5063181146283",
-      "bcOrder": 123
+      "bcOrder": 124
     },
     {
       "id": 32,
@@ -3381,7 +3382,7 @@
         "Agdibate"
       ],
       "upc": "5063181135799",
-      "bcOrder": 124
+      "bcOrder": 125
     },
     {
       "id": 29,
@@ -3411,7 +3412,7 @@
         "Spirals"
       ],
       "upc": "5063181098803",
-      "bcOrder": 125
+      "bcOrder": 126
     },
     {
       "id": 28,
@@ -3441,7 +3442,7 @@
         "Phone Home"
       ],
       "upc": "5063181098797",
-      "bcOrder": 126
+      "bcOrder": 127
     },
     {
       "id": 31,
@@ -3469,7 +3470,7 @@
         "More Than a Free Man"
       ],
       "upc": "5063181063573",
-      "bcOrder": 128
+      "bcOrder": 129
     },
     {
       "id": 24,
@@ -3499,7 +3500,7 @@
         "Mercury"
       ],
       "upc": "5063181035914",
-      "bcOrder": 129
+      "bcOrder": 130
     },
     {
       "id": 25,
@@ -3527,7 +3528,7 @@
         "Future of Mankind"
       ],
       "upc": "5063181035976",
-      "bcOrder": 130
+      "bcOrder": 131
     },
     {
       "id": 23,
@@ -3559,7 +3560,7 @@
         "All over the Place"
       ],
       "upc": "5063181023379",
-      "bcOrder": 131
+      "bcOrder": 132
     },
     {
       "id": 18,
@@ -3589,7 +3590,7 @@
         "Balada"
       ],
       "upc": "5063181011925",
-      "bcOrder": 132
+      "bcOrder": 133
     },
     {
       "id": 19,
@@ -3619,7 +3620,7 @@
         "Noisy Silence"
       ],
       "upc": "5063181011536",
-      "bcOrder": 133
+      "bcOrder": 134
     },
     {
       "id": 20,
@@ -3651,7 +3652,7 @@
         "Dream Like X"
       ],
       "upc": "5063181004224",
-      "bcOrder": 134
+      "bcOrder": 135
     },
     {
       "id": 22,
@@ -3683,7 +3684,7 @@
         "Ladle Madle"
       ],
       "upc": "5057272994792",
-      "bcOrder": 135
+      "bcOrder": 136
     },
     {
       "id": 21,
@@ -3713,7 +3714,7 @@
         "She and the Moon"
       ],
       "upc": "5057272963644",
-      "bcOrder": 136
+      "bcOrder": 137
     },
     {
       "id": 17,
@@ -3743,7 +3744,7 @@
         "Psy-Fi"
       ],
       "upc": "5057272924638",
-      "bcOrder": 137
+      "bcOrder": 138
     },
     {
       "id": 15,
@@ -3774,7 +3775,7 @@
         "Euphoria"
       ],
       "upc": "5057272913571",
-      "bcOrder": 138
+      "bcOrder": 139
     },
     {
       "id": 14,
@@ -3804,7 +3805,7 @@
         "Endless"
       ],
       "upc": "5057272903954",
-      "bcOrder": 139
+      "bcOrder": 140
     },
     {
       "id": 16,
@@ -3834,7 +3835,7 @@
         "Patterns"
       ],
       "upc": "5057272903800",
-      "bcOrder": 140
+      "bcOrder": 141
     },
     {
       "id": 13,
@@ -3865,7 +3866,7 @@
         "The Unknown Future"
       ],
       "upc": "5057272893576",
-      "bcOrder": 141
+      "bcOrder": 142
     },
     {
       "id": 12,
@@ -3895,7 +3896,7 @@
         "Talk with Me"
       ],
       "upc": "5057272884918",
-      "bcOrder": 142
+      "bcOrder": 143
     },
     {
       "id": 10,
@@ -3925,7 +3926,7 @@
         "Moon"
       ],
       "upc": "5057272877156",
-      "bcOrder": 143
+      "bcOrder": 144
     },
     {
       "id": 9,
@@ -3955,7 +3956,7 @@
         "Shoby Groovy"
       ],
       "upc": "5057272845902",
-      "bcOrder": 144
+      "bcOrder": 145
     },
     {
       "id": 8,
@@ -3986,7 +3987,7 @@
         "Kambo Spirit"
       ],
       "upc": "5057272829018",
-      "bcOrder": 145
+      "bcOrder": 146
     },
     {
       "id": 7,
@@ -4017,7 +4018,7 @@
         "Swamp Thoughts"
       ],
       "upc": "5057272815868",
-      "bcOrder": 146
+      "bcOrder": 147
     },
     {
       "id": 6,
@@ -4049,7 +4050,7 @@
         "Moon Walking"
       ],
       "upc": "5057272794804",
-      "bcOrder": 147
+      "bcOrder": 148
     },
     {
       "id": 5,
@@ -4078,7 +4079,7 @@
         "Salam"
       ],
       "upc": "5057272775636",
-      "bcOrder": 148
+      "bcOrder": 149
     },
     {
       "id": 4,
@@ -4109,7 +4110,7 @@
         "Aurora"
       ],
       "upc": "5057272775629",
-      "bcOrder": 149
+      "bcOrder": 150
     },
     {
       "id": 3,
@@ -4139,7 +4140,7 @@
         "Believe in the Planet"
       ],
       "upc": "5057272752866",
-      "bcOrder": 150
+      "bcOrder": 151
     },
     {
       "id": 137,
@@ -4340,5 +4341,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-05T15:29:46.257Z"
+  "updated": "2026-12-06T15:32:34.825Z"
 }
