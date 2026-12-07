@@ -1,18 +1,11 @@
-Sync 2026-12-06T15:32:34.827Z
+Sync 2026-12-07T19:03:22.954Z
 Checking the Comet store…
   155 releases in the store
 Spotify: 3 recent albums from the label
-Looking up platform links for 1 releases…
-  ! beatport catalog unavailable: HTTP 403 for https://www.beatport.com/label/comet-musicians/101053/releases?page=1&per_page=50
-  bandcamp catalog: 152 items
-  soundcloud catalog: 12 items
-  youtube catalog: 15 items
-    · Broosh & Elastic - Sonar
-    · Groovity - Transforming
-    · Groovity & Reidak - Meaning Of Music
-    · Bigitam X Leex X Widox - Tabla Hafla
-    · Ornament - The Return
-    · Ornament - Mind Manifest
-Bandcamp order: 143 releases placed
-  Sonar: found bandcamp
+Looking up platform links for 0 releases…
+  beatport catalog: 0 items
+  bandcamp catalog: 0 items
+  soundcloud catalog: 0 items
+  youtube catalog: 0 items
+Bandcamp order: 144 releases placed
 Saved changes.
