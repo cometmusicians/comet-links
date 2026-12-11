@@ -1,11 +1,19 @@
-Sync 2026-12-09T20:37:48.918Z
+Sync 2026-12-11T09:46:20.649Z
 Checking the Comet store…
-  155 releases in the store
-Spotify: 3 recent albums from the label
-Looking up platform links for 0 releases…
-  beatport catalog: 0 items
-  bandcamp catalog: 0 items
-  soundcloud catalog: 0 items
-  youtube catalog: 0 items
+  156 releases in the store
+  + New: Ta Ke Ta by Jahrin
+Spotify: 4 recent albums from the label
+Looking up platform links for 1 releases…
+  ! beatport catalog unavailable: HTTP 403 for https://www.beatport.com/label/comet-musicians/101053/releases?page=1&per_page=50
+  bandcamp catalog: 153 items
+  soundcloud catalog: 12 items
+  youtube catalog: 15 items
+    · Jahrin - Ta Ke Ta
+    · Broosh & Elastic - Sonar
+    · Groovity - Transforming
+    · Groovity & Reidak - Meaning Of Music
+    · Bigitam & Leex & Widox - Tabla Hafla
+    · Ornament - The Return
 Bandcamp order: 144 releases placed
-No changes.
+  Ta Ke Ta: found youtube · still missing apple, soundcloud
+Saved changes.
