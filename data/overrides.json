@@ -17,5 +17,10 @@
   "sonar": {
     "beatport": "https://www.beatport.com/release/sonar/7762135",
     "soundcloud": "https://soundcloud.com/comet-collective/broosh-elastic-sonar-original"
+  },
+  "ta-ke-ta": {
+    "bandcamp": "https://comet-collective.bandcamp.com/album/ta-ke-ta",
+    "beatport": "https://www.beatport.com/release/ta-ke-ta/7773445",
+    "spotify": "https://open.spotify.com/track/6s4C0lcyuWVDZjBi2CASbB"
   }
 }
