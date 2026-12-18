@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "id": 173,
+      "links": {
+        "store": "https://cometcollective.ampsuite.com/store/view_release?release=173",
+        "soundcloud": "https://soundcloud.com/comet-collective/sets/elastic-common-ground",
+        "spotify": "https://open.spotify.com/album/5sYBqkrI0RO7plbEOpcoMZ",
+        "apple": "https://music.apple.com/us/album/common-ground/6843712873"
+      },
+      "checks": 1,
+      "title": "Common Ground",
+      "artists": [
+        "Elastic"
+      ],
+      "label": "Comet Collective",
+      "genre": "Psy Trance",
+      "blurb": "'Common Ground' is the second album by Elastic, created in collaboration with a number of artists from Comet Collective. The album brings together previously released collaborations alongside an equal number of new tracks, connecting past projects with new\r\n creative partnerships.\r\n\r\nThe title reflects the way the album was made and the philosophy behind Comet Collective itself: finding common ground through music, sharing ideas, and building a community through the process of creating together.",
+      "artSource": "https://cometcollective.ampsuite.com/uploaded/500x500/img_392386748_11621.jpg",
+      "slug": "common-ground",
+      "addedAt": "2026-12-18",
+      "art": "art/common-ground.jpg",
+      "releaseDate": "2026-12-18",
+      "tracks": [
+        "The Ritual - Intro",
+        "Sonar",
+        "Mantis",
+        "Knocking on the Door",
+        "Huka",
+        "Medicina",
+        "Imagine - Leex & Widox Remix",
+        "Sunbird",
+        "Mother Earth",
+        "Shuv Pa'am"
+      ],
+      "upc": "5063857898027",
+      "lastChecked": "2026-12-18"
+    },
+    {
       "id": 172,
       "links": {
         "store": "https://cometcollective.ampsuite.com/store/view_release?release=172",
@@ -4362,5 +4398,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-11T09:46:20.648Z"
+  "updated": "2026-12-18T05:14:39.372Z"
 }
