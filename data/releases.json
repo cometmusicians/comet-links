@@ -1,6 +1,26 @@
 {
   "releases": [
     {
+      "id": 172,
+      "links": {
+        "store": "https://cometcollective.ampsuite.com/store/view_release?release=172",
+        "youtube": "https://www.youtube.com/watch?v=c5saTP0m44k"
+      },
+      "checks": 1,
+      "title": "Ta Ke Ta",
+      "artists": [
+        "Jahrin"
+      ],
+      "label": "Comet Collective",
+      "genre": "Psy Trance",
+      "blurb": "Some ideas start with a rhythm. Others with a sound that gets stuck in your head.\r\n\r\nFor Jahrin, it was somewhere in between. One groove, one unexpected spark, and suddenly, 'Ta Ke Ta'. What started as a playful idea turned into a nonstop journey, where one groove leads to another and the rhythm never looks back.\r\n\r\nThe journey took a few unexpected turns along the way, but some ideas have a way of finding their own direction.\r\n\r\nAnd when the music hits, sometimes all you can do is get lost in the groove.",
+      "artSource": "https://cometcollective.ampsuite.com/uploaded/500x500/img_134101921_11774.jpg",
+      "slug": "ta-ke-ta",
+      "addedAt": "2026-12-11",
+      "art": "art/ta-ke-ta.jpg",
+      "lastChecked": "2026-12-11"
+    },
+    {
       "id": 173,
       "links": {
         "store": "https://cometcollective.ampsuite.com/store/view_release?release=173",
@@ -10,7 +30,7 @@
         "bandcamp": "https://comet-collective.bandcamp.com/album/common-ground",
         "youtube": "https://www.youtube.com/watch?v=hlVIx-ougos"
       },
-      "checks": 2,
+      "checks": 3,
       "title": "Common Ground",
       "artists": [
         "Elastic"
@@ -36,27 +56,8 @@
         "Shuv Pa'am"
       ],
       "upc": "5063857898027",
-      "lastChecked": "2026-12-18"
-    },
-    {
-      "id": 172,
-      "links": {
-        "store": "https://cometcollective.ampsuite.com/store/view_release?release=172",
-        "youtube": "https://www.youtube.com/watch?v=c5saTP0m44k"
-      },
-      "checks": 1,
-      "title": "Ta Ke Ta",
-      "artists": [
-        "Jahrin"
-      ],
-      "label": "Comet Collective",
-      "genre": "Psy Trance",
-      "blurb": "Some ideas start with a rhythm. Others with a sound that gets stuck in your head.\r\n\r\nFor Jahrin, it was somewhere in between. One groove, one unexpected spark, and suddenly, 'Ta Ke Ta'. What started as a playful idea turned into a nonstop journey, where one groove leads to another and the rhythm never looks back.\r\n\r\nThe journey took a few unexpected turns along the way, but some ideas have a way of finding their own direction.\r\n\r\nAnd when the music hits, sometimes all you can do is get lost in the groove.",
-      "artSource": "https://cometcollective.ampsuite.com/uploaded/500x500/img_134101921_11774.jpg",
-      "slug": "ta-ke-ta",
-      "addedAt": "2026-12-11",
-      "art": "art/ta-ke-ta.jpg",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-19",
+      "bcOrder": 0
     },
     {
       "id": 171,
@@ -4400,5 +4401,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-18T12:37:33.906Z"
+  "updated": "2026-12-19T11:52:43.569Z"
 }
