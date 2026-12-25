@@ -1,4 +1,4 @@
-Sync 2026-12-25T00:05:14.365Z
+Sync 2026-12-25T05:54:37.723Z
 Checking the Comet store…
   157 releases in the store
 Spotify: 3 recent albums from the label
@@ -6,12 +6,13 @@ Looking up platform links for 1 releases…
   ! beatport catalog unavailable: HTTP 403 for https://www.beatport.com/label/comet-musicians/101053/releases?page=1&per_page=50
   bandcamp catalog: 154 items
   soundcloud catalog: 12 items
-  youtube catalog: 15 items
-    · Elastic & Gur - Mother Earth
-    · Elastic & Aasha - Koncking On The Door
+  ! YouTube feed https://www.youtube.com/@cometcollective HTTP 503 · reading the channel page instead
+  youtube catalog: 30 items
     · Elastic & Reidak - Sunbird
-    · Elastic & Broosh   Sonar
+    · Elastic & Aasha - Koncking On The Door
+    · Elastic & Gur - Mother Earth
     · Elastic - The Ritual (Intro)
+    · Elastic & Broosh   Sonar
     · Elastic & Bigitam - Huka
 Bandcamp order: 145 releases placed
   Common Ground: nothing new · still missing beatport

@@ -30,7 +30,7 @@
         "bandcamp": "https://comet-collective.bandcamp.com/album/common-ground",
         "youtube": "https://www.youtube.com/watch?v=hlVIx-ougos"
       },
-      "checks": 8,
+      "checks": 9,
       "title": "Common Ground",
       "artists": [
         "Elastic"
@@ -4401,5 +4401,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-25T00:05:14.364Z"
+  "updated": "2026-12-25T05:54:37.721Z"
 }
