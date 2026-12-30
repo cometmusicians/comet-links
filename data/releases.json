@@ -30,7 +30,7 @@
         "bandcamp": "https://comet-collective.bandcamp.com/album/common-ground",
         "youtube": "https://www.youtube.com/watch?v=hlVIx-ougos"
       },
-      "checks": 14,
+      "checks": 15,
       "title": "Common Ground",
       "artists": [
         "Elastic"
@@ -56,7 +56,7 @@
         "Shuv Pa'am"
       ],
       "upc": "5063857898027",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-30",
       "bcOrder": 0
     },
     {
@@ -4401,5 +4401,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-29T14:53:42.963Z"
+  "updated": "2026-12-30T14:03:19.044Z"
 }
