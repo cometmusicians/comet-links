@@ -5,9 +5,10 @@
       "links": {
         "store": "https://cometcollective.ampsuite.com/store/view_release?release=177",
         "spotify": "https://open.spotify.com/album/13IKVVOXyzMZk2HWGAwApq",
-        "apple": "https://music.apple.com/us/album/rain-of-comets-vol-2-compiled-by-p-t-s-d/6851091844"
+        "apple": "https://music.apple.com/us/album/rain-of-comets-vol-2-compiled-by-p-t-s-d/6851091844",
+        "youtube": "https://www.youtube.com/watch?v=Ym9tlu-ftcA"
       },
-      "checks": 2,
+      "checks": 3,
       "title": "Rain of Comets, Vol. 2 Compiled by P.T.S.D",
       "artists": [
         "Various Artists"
@@ -65,7 +66,7 @@
         "bandcamp": "https://comet-collective.bandcamp.com/album/common-ground",
         "youtube": "https://www.youtube.com/watch?v=hlVIx-ougos"
       },
-      "checks": 17,
+      "checks": 18,
       "title": "Common Ground",
       "artists": [
         "Elastic"
@@ -4436,5 +4437,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2027-01-01T06:46:18.940Z"
+  "updated": "2027-01-01T15:47:37.919Z"
 }
