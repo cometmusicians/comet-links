@@ -1,20 +1,20 @@
-Sync 2027-01-01T01:21:06.931Z
+Sync 2027-01-01T06:46:18.942Z
 Checking the Comet store…
   158 releases in the store
-  + New: Rain of Comets, Vol. 2 Compiled by P.T.S.D by Various Artists
-Spotify: 2 recent albums from the label
+Spotify: 3 recent albums from the label
 Looking up platform links for 2 releases…
   ! beatport catalog unavailable: HTTP 403 for https://www.beatport.com/label/comet-musicians/101053/releases?page=1&per_page=50
   bandcamp catalog: 154 items
   soundcloud catalog: 12 items
-  youtube catalog: 15 items
-    · Elastic & Gur - Mother Earth
-    · Elastic & Aasha - Koncking On The Door
+  ! YouTube feed https://www.youtube.com/@cometcollective HTTP 503 · reading the channel page instead
+  youtube catalog: 30 items
     · Elastic & Reidak - Sunbird
-    · Elastic & Broosh   Sonar
+    · Elastic & Aasha - Koncking On The Door
+    · Elastic & Gur - Mother Earth
     · Elastic - The Ritual (Intro)
+    · Elastic & Broosh   Sonar
     · Elastic & Bigitam - Huka
 Bandcamp order: 145 releases placed
-  Rain of Comets, Vol. 2 Compiled by P.T.S.D: nothing new · still missing beatport, bandcamp, spotify, apple, soundcloud, youtube
+  Rain of Comets, Vol. 2 Compiled by P.T.S.D: found spotify, apple · still missing beatport, bandcamp, soundcloud, youtube
   Common Ground: nothing new · still missing beatport
 Saved changes.
