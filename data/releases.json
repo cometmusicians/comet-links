@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "id": 177,
+      "links": {
+        "store": "https://cometcollective.ampsuite.com/store/view_release?release=177"
+      },
+      "checks": 1,
+      "title": "Rain of Comets, Vol. 2 Compiled by P.T.S.D",
+      "artists": [
+        "Various Artists"
+      ],
+      "label": "Comet Collective",
+      "genre": "Psy Trance",
+      "blurb": "In his first collaboration with Comet Collective, P.T.S.D. presents Rain of Comets, Vol. 2, offering an insight into his musical taste and approach as a DJ.\r\nRooted in the psychedelic spirit of the late '80s and '90s, the compilation looks beyond the conventional boundaries of contemporary psytrance.\r\nThe idea was to bring together tracks that have something of their own to offer, moving freely between different styles while staying true to their psychedelic roots. Each track was chosen for its individual character rather than its adherence to a particular sound or subgenre.\r\nThrough his selection, P.T.S.D. offers different perspectives on what psychedelic music can be.\r\nConnected by their roots, unrestricted in their direction.",
+      "artSource": "https://cometcollective.ampsuite.com/uploaded/500x500/img_988697952_12151.jpg",
+      "slug": "rain-of-comets-vol-2-compiled-by-ptsd",
+      "addedAt": "2027-01-01",
+      "art": "art/rain-of-comets-vol-2-compiled-by-ptsd.jpg",
+      "lastChecked": "2027-01-01"
+    },
+    {
       "id": 172,
       "links": {
         "store": "https://cometcollective.ampsuite.com/store/view_release?release=172",
@@ -30,7 +49,7 @@
         "bandcamp": "https://comet-collective.bandcamp.com/album/common-ground",
         "youtube": "https://www.youtube.com/watch?v=hlVIx-ougos"
       },
-      "checks": 15,
+      "checks": 16,
       "title": "Common Ground",
       "artists": [
         "Elastic"
@@ -56,7 +75,7 @@
         "Shuv Pa'am"
       ],
       "upc": "5063857898027",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "bcOrder": 0
     },
     {
@@ -4401,5 +4420,5 @@
       "lastChecked": "2026-11-06"
     }
   ],
-  "updated": "2026-12-30T14:03:19.044Z"
+  "updated": "2027-01-01T01:21:06.930Z"
 }
